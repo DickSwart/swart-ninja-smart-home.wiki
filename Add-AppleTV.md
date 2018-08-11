@@ -39,20 +39,20 @@ If you want to discover new devices automatically, just make sure you have `disc
 $ sudo -u homeassistant -H -s
 $ atvremote scan
 ```
-Hold your thumbs and hopfully you will get an output that looks like this:
+Hold your thumbs and hopefully you will get an output that looks like this:
 ```
 Found Apple TVs:
 - Apple TV at 10.0.10.22 (login id: 00000000-1234-5678-9abc-def012345678)
 
 Note: You must use 'pair' with devices that have home sharing disabled
 ```
-If no Apple Tv gets returned try to scan with a longer time out.
+If no Apple Tv gets returned, try to scan with a long timeout.
 ```
 $ atvremote -t 9 scan
 ```
-If you still dont get any results return to your apple tv and disable and re-enable _Home Sharing_ and then restart your apple tv (_Settings > System > Restart_) and scan again using the commands above.
+If you still don't get any results returned, head over to your Apple TV and disable and re-enable _Home Sharing_ and then restart your apple tv (_Settings > System > Restart_) and scan again using the commands above.
 
-8. Now edit your `configuration.yaml` file (I'm using the example output values from above, you should use your own Apple TV `login id` and `ip address`).
+8. Now edit your `configuration.yaml` file (I'm using the example output values from above, you should use your own Apple TV `login id` and `IP address`).
 ```
 # Example configuration.yaml entry
 apple_tv:
@@ -70,11 +70,12 @@ $ sudo systemctl start home-assistant@homeassistant.service
 ```
 11. Go get a beer!!
 
-For the authentication part of the setup I just followed the [official documentation](https://www.home-assistant.io/components/apple_tv/#setting-up-device-authentication).
+### Setting up device authentication:
+For the authentication part of the setup, I just followed the [official documentation](https://www.home-assistant.io/components/apple_tv/#setting-up-device-authentication).
 
-Do this infront of your Apple TV as you will be required to enter a pin, running back and forward is not a good idea (I tried, it sucks! LOL)
+Do this in front of your Apple TV as you will be required to enter a pin, running back and forward is not a good idea (I tried, it sucks! LOL)
 
-#### Refferances
+### References
 Home Assistant Apple TV Componant - https://www.home-assistant.io/components/apple_tv
 atvremote - http://pyatv.readthedocs.io/en/master/atvremote.html
 Home Assistant Forum - https://community.home-assistant.io/
