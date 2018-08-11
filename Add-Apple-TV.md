@@ -1,6 +1,3 @@
-## Add Apple TV to Home-Assistant
-Component page: [https://home-assistant.io/components/apple_tv/](https://home-assistant.io/components/apple_tv/)
-
 ### Intro
 I had issues finding my Apple TV with the scan as explained in the [official documentation](https://home-assistant.io/components/apple_tv/), So this is what I did to finally get it working.
 
