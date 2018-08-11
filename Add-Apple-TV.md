@@ -1,4 +1,3 @@
-### Intro
 I had issues finding my Apple TV with the scan as explained in the [official documentation](https://home-assistant.io/components/apple_tv/), So this is what I did to finally get it working.
 
 ### Installation:
@@ -73,6 +72,6 @@ For the authentication part of the setup, I just followed the [official document
 Do this in front of your Apple TV as you will be required to enter a pin, running back and forward is not a good idea (I tried, it sucks! LOL)
 
 ### References
-Home Assistant Apple TV Componant - https://www.home-assistant.io/components/apple_tv
-atvremote - http://pyatv.readthedocs.io/en/master/atvremote.html
-Home Assistant Forum - https://community.home-assistant.io/
+* Home Assistant Apple TV Componant - https://www.home-assistant.io/components/apple_tv
+* atvremote - http://pyatv.readthedocs.io/en/master/atvremote.html
+* Home Assistant Forum - https://community.home-assistant.io/
