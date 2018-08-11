@@ -1,4 +1,4 @@
-# Add AppleTV to Home-Assistant
+## Add Apple TV to Home-Assistant
 Component page: [https://home-assistant.io/components/apple_tv/](https://home-assistant.io/components/apple_tv/)
 
 ### Intro
