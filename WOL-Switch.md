@@ -6,11 +6,11 @@ Wake on LAN (WOL) will only work if the computer _supports_ it and it is _enable
 
 ### Enable Wake on LAN in BIOS
 1. To enable Wake on LAN you will need to restart your computer and enter the BIOS _(Normally by pressing `F`, `F12` or the `Del` key on your keyboard)_.
-2. Go to power management and look for Wake on lan, make sure it is enabled.
+2. Go to power management and look for Wake on Lan, make sure it is enabled.
 3. Save and exit the BIOS (Normally the `F10` key).
 
 ### Software
-We will need to install software to be able to put the pc in sleep mode as there is no _"out of the box"_ functionality to do this. It is possible to shutdown the PC without any software but if you do that you cannot wake the PC.
+We will need to install software to enable us to put the PC in sleep mode as there is no _"out of the box"_ functionality to do this. It is possible to shutdown the PC without any software but if you do that you cannot wake the PC.
 
 Wake on LAN will only work if the PC is in Hibernate or Sleep mode.
 
