@@ -1,4 +1,4 @@
-Using the [Wake on LAN Switch](https://www.home-assistant.io/components/switch.wake_on_lan/) to turn my remote windows 10 pc off and then waking it up again.
+Using the [Wake on LAN Switch](https://www.home-assistant.io/components/switch.wake_on_lan/) to turn my remote windows 10 PC off and then waking it up again.
 
 Wake on LAN (WOL) will only work if the computer _supports_ it and it is _enabled_.
 
