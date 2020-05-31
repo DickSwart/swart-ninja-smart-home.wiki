@@ -1,0 +1,2 @@
+- [Tasmota](https://github.com/arendst/Sonoff-Tasmota)
+- [Tasmota Device Templates Repository](https://blakadder.github.io/templates/index.html)
