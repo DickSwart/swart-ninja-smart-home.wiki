@@ -1,4 +1,4 @@
-## Settings for Aeotec Nano Dimmer that I found work well from me
+Settings for Aeotec Nano Dimmer that I found work well from me
 
 <table>
 <thead>
